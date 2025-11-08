@@ -1,0 +1,34 @@
+{
+  "page": {
+    "id": "demo_page_fb",
+    "name": "Demo Facebook Page",
+    "followers_count": 5200,
+    "link": "https://facebook.com/demo_page"
+  },
+  "posts": [
+    {
+      "id": "fb_1",
+      "message": "Welcome to SocialLens demo page!",
+      "created_time": "2025-10-15",
+      "type": "status",
+      "shares": 3,
+      "reactions": 45,
+      "comments": 6,
+      "impressions": 950
+    },
+    {
+      "id": "fb_2",
+      "message": "Analyzing our engagement this week 🔥",
+      "created_time": "2025-10-18",
+      "type": "photo",
+      "shares": 5,
+      "reactions": 78,
+      "comments": 10,
+      "impressions": 1200
+    }
+  ],
+  "insights": {
+    "page_impressions": 1075,
+    "page_engagement": 71.5
+  }
+}
