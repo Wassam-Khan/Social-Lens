@@ -1,0 +1,32 @@
+{
+  "profile": {
+    "username": "DemoUser",
+    "followers": 1420,
+    "following": 190,
+    "bio": "Digital Creator | Exploring social insights",
+    "posts_count": 36
+  },
+  "media": [
+    {
+      "id": "p1",
+      "caption": "Exploring the analytics of my first post!",
+      "likes": 280,
+      "comments": 32,
+      "reach": 740,
+      "timestamp": "2025-10-20"
+    },
+    {
+      "id": "p2",
+      "caption": "Behind the scenes of SocialLens.",
+      "likes": 410,
+      "comments": 28,
+      "reach": 980,
+      "timestamp": "2025-10-22"
+    }
+  ],
+  "insights": {
+    "avg_engagement_rate": 4.3,
+    "avg_reach": 860,
+    "top_post_id": "p2"
+  }
+}
